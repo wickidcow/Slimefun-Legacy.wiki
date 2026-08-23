@@ -1,0 +1,8 @@
+The Juicer is a [Basic Machine](https://github.com/wickidcow/Slimefun-Legacy/wiki/Basic-Machines) which can be used to create juices from certain fruits.  
+
+## Obtaining
+The Juicer is a multiblock structure, it consists of a dispenser, a nether brick fence and some glass.  
+
+![Juicer Setup](images/multiblock-juicer.png)
+
+You can also place an [Output Chest](https://github.com/wickidcow/Slimefun-Legacy/wiki/Output-Chest) next to the dispenser to collect the juices.
