@@ -29,7 +29,7 @@ The original Slimefun 4 community wiki remains an important historical and conce
 
 ## Support
 
-For bugs, use the Slimefun Legacy repository's **Issues** page and include the evidence listed in [Troubleshooting](Troubleshooting.md).
+For bugs, use the Slimefun Legacy repository's **Issues** page and include the evidence listed in [Troubleshooting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Troubleshooting).
 
 For addon-specific bugs, identify the owning addon and report the problem to the correct maintainer when the evidence points outside the core.
 

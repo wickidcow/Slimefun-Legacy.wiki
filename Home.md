@@ -5,7 +5,7 @@
 # Slimefun Legacy Wiki
 ### The classic Slimefun 4 knowledge base, maintained for modern Paper servers
 
-**[Getting Started](Getting-Started.md)** · **[Install](Installing-Slimefun.md)** · **[Addons](Addons.md)** · **[FAQ](FAQ.md)** · **[Common Issues](Common-Issues.md)** · **[Developers](Developer-Guide.md)**
+**[Getting Started](https://github.com/wickidcow/Slimefun-Legacy/wiki/Getting-Started)** · **[Install](https://github.com/wickidcow/Slimefun-Legacy/wiki/Installing-Slimefun)** · **[Addons](https://github.com/wickidcow/Slimefun-Legacy/wiki/Addons)** · **[FAQ](https://github.com/wickidcow/Slimefun-Legacy/wiki/FAQ)** · **[Common Issues](https://github.com/wickidcow/Slimefun-Legacy/wiki/Common-Issues)** · **[Developers](https://github.com/wickidcow/Slimefun-Legacy/wiki/Developer-Guide)**
 
 </div>
 
@@ -18,41 +18,41 @@ Legacy-maintained pages take precedence. Classic item and gameplay pages that ha
 
 # Overview
 
-* [What is Slimefun Legacy?](Slimefun-in-a-Nutshell.md)
-* [How to install Slimefun Legacy](Installing-Slimefun.md)
-  * [Server performance and optimization](Server-Optimizations.md)
-* [Addons for Slimefun Legacy](Addons.md)
-* [Getting Started](Getting-Started.md)
-* [Enhanced Guide](Enhanced-Guide.md)
-* [Permissions](Permissions.md) & [Commands](Commands.md)
-* [Help us expand the Wiki](Expanding-the-Wiki.md)
-* [Frequently Asked Questions (FAQ)](FAQ.md)
-* [Common Issues](Common-Issues.md)
-* [Create or maintain an Addon](Developer-Guide.md)
+* [What is Slimefun Legacy?](https://github.com/wickidcow/Slimefun-Legacy/wiki/Slimefun-in-a-Nutshell)
+* [How to install Slimefun Legacy](https://github.com/wickidcow/Slimefun-Legacy/wiki/Installing-Slimefun)
+  * [Server performance and optimization](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Optimizations)
+* [Addons for Slimefun Legacy](https://github.com/wickidcow/Slimefun-Legacy/wiki/Addons)
+* [Getting Started](https://github.com/wickidcow/Slimefun-Legacy/wiki/Getting-Started)
+* [Enhanced Guide](https://github.com/wickidcow/Slimefun-Legacy/wiki/Enhanced-Guide)
+* [Permissions](https://github.com/wickidcow/Slimefun-Legacy/wiki/Permissions) & [Commands](https://github.com/wickidcow/Slimefun-Legacy/wiki/Commands)
+* [Help us expand the Wiki](https://github.com/wickidcow/Slimefun-Legacy/wiki/Expanding-the-Wiki)
+* [Frequently Asked Questions (FAQ)](https://github.com/wickidcow/Slimefun-Legacy/wiki/FAQ)
+* [Common Issues](https://github.com/wickidcow/Slimefun-Legacy/wiki/Common-Issues)
+* [Create or maintain an Addon](https://github.com/wickidcow/Slimefun-Legacy/wiki/Developer-Guide)
 
 ## Content / Item Categories
 
 These category names intentionally follow the classic Slimefun 4 wiki so existing item links and player habits remain familiar.
 
-* [Weapons](Weapons.md)
-* [Items](Items.md)
-* [Food](Food.md)
-* [Basic Machines](Basic-Machines.md)
-* [Resources](Resources.md)
-* [Tools](Tools.md)
-* [Armor](Armor.md)
-* [Magical Armor](Magical-Armor.md)
-* [Magical Items](Magical-Items.md)
-* [Magical Gadgets](Magical-Gadgets.md)
-* [Talismans](Talismans.md)
-* [Technical Components](Technical-Components.md)
-* [Miscellaneous](Miscellaneous-Items.md)
-* [Energy & Electricity](Electric-Machines.md)
-* [GPS](GPS.md)
-* [Technical Gadgets](Technical-Gadgets.md)
-* [Programmable Androids](Androids.md)
-* [Cargo Management](Cargo-Management.md)
-* [Seasonal Categories](Seasonal-Categories.md)
+* [Weapons](https://github.com/wickidcow/Slimefun-Legacy/wiki/Weapons)
+* [Items](https://github.com/wickidcow/Slimefun-Legacy/wiki/Items)
+* [Food](https://github.com/wickidcow/Slimefun-Legacy/wiki/Food)
+* [Basic Machines](https://github.com/wickidcow/Slimefun-Legacy/wiki/Basic-Machines)
+* [Resources](https://github.com/wickidcow/Slimefun-Legacy/wiki/Resources)
+* [Tools](https://github.com/wickidcow/Slimefun-Legacy/wiki/Tools)
+* [Armor](https://github.com/wickidcow/Slimefun-Legacy/wiki/Armor)
+* [Magical Armor](https://github.com/wickidcow/Slimefun-Legacy/wiki/Magical-Armor)
+* [Magical Items](https://github.com/wickidcow/Slimefun-Legacy/wiki/Magical-Items)
+* [Magical Gadgets](https://github.com/wickidcow/Slimefun-Legacy/wiki/Magical-Gadgets)
+* [Talismans](https://github.com/wickidcow/Slimefun-Legacy/wiki/Talismans)
+* [Technical Components](https://github.com/wickidcow/Slimefun-Legacy/wiki/Technical-Components)
+* [Miscellaneous](https://github.com/wickidcow/Slimefun-Legacy/wiki/Miscellaneous-Items)
+* [Energy & Electricity](https://github.com/wickidcow/Slimefun-Legacy/wiki/Electric-Machines)
+* [GPS](https://github.com/wickidcow/Slimefun-Legacy/wiki/GPS)
+* [Technical Gadgets](https://github.com/wickidcow/Slimefun-Legacy/wiki/Technical-Gadgets)
+* [Programmable Androids](https://github.com/wickidcow/Slimefun-Legacy/wiki/Androids)
+* [Cargo Management](https://github.com/wickidcow/Slimefun-Legacy/wiki/Cargo-Management)
+* [Seasonal Categories](https://github.com/wickidcow/Slimefun-Legacy/wiki/Seasonal-Categories)
 
 ## Slimefun Legacy guides
 
@@ -60,21 +60,21 @@ The following pages document areas where Legacy adds new maintenance, compatibil
 
 | Guide | What it covers |
 | --- | --- |
-| [Enhanced Guide](Enhanced-Guide.md) | Search, bookmarks, recipe preparation and machine recipe browsing |
-| [Research & Progression](Research-and-Progression.md) | Research, XP and progression planning |
-| [Energy Networks](Energy-Networks.md) | Generation, storage, distribution and consumers |
-| [Cargo Networks](Cargo-Networks.md) | Item transport, channels and factory automation |
-| [Factory Design Patterns](Factory-Design-Patterns.md) | Reliable production-line layouts and debugging patterns |
-| [Backpacks & Storage](Backpacks-and-Storage.md) | Portable storage and Legacy safety behavior |
-| [Installation & Upgrades](Installation-and-Upgrades.md) | Backup-first deployment and migration guidance |
-| [Server Owner Guide](Server-Owner-Guide.md) | Production operation and maintenance |
-| [Server Configuration](Server-Configuration.md) | Important Legacy configuration choices |
-| [Protection Plugins & Claims](Protection-Plugins-and-Claims.md) | Protection integration and claim behavior |
-| [Addon Ecosystem](Addon-Ecosystem.md) | Installing and evaluating Slimefun addons |
-| [Compatibility & Addons](Compatibility-and-Addons.md) | Runtime and API compatibility expectations |
-| [Doctor & Diagnostics](Doctor-and-Diagnostics.md) | Recovery, dependency, runtime and integration diagnostics |
-| [Troubleshooting](Troubleshooting.md) | Structured problem diagnosis |
-| [Bug Reporting](Bug-Reporting.md) | Information needed for useful bug reports |
+| [Enhanced Guide](https://github.com/wickidcow/Slimefun-Legacy/wiki/Enhanced-Guide) | Search, bookmarks, recipe preparation and machine recipe browsing |
+| [Research & Progression](https://github.com/wickidcow/Slimefun-Legacy/wiki/Research-and-Progression) | Research, XP and progression planning |
+| [Energy Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Energy-Networks) | Generation, storage, distribution and consumers |
+| [Cargo Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Cargo-Networks) | Item transport, channels and factory automation |
+| [Factory Design Patterns](https://github.com/wickidcow/Slimefun-Legacy/wiki/Factory-Design-Patterns) | Reliable production-line layouts and debugging patterns |
+| [Backpacks & Storage](https://github.com/wickidcow/Slimefun-Legacy/wiki/Backpacks-and-Storage) | Portable storage and Legacy safety behavior |
+| [Installation & Upgrades](https://github.com/wickidcow/Slimefun-Legacy/wiki/Installation-and-Upgrades) | Backup-first deployment and migration guidance |
+| [Server Owner Guide](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Owner-Guide) | Production operation and maintenance |
+| [Server Configuration](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Configuration) | Important Legacy configuration choices |
+| [Protection Plugins & Claims](https://github.com/wickidcow/Slimefun-Legacy/wiki/Protection-Plugins-and-Claims) | Protection integration and claim behavior |
+| [Addon Ecosystem](https://github.com/wickidcow/Slimefun-Legacy/wiki/Addon-Ecosystem) | Installing and evaluating Slimefun addons |
+| [Compatibility & Addons](https://github.com/wickidcow/Slimefun-Legacy/wiki/Compatibility-and-Addons) | Runtime and API compatibility expectations |
+| [Doctor & Diagnostics](https://github.com/wickidcow/Slimefun-Legacy/wiki/Doctor-and-Diagnostics) | Recovery, dependency, runtime and integration diagnostics |
+| [Troubleshooting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Troubleshooting) | Structured problem diagnosis |
+| [Bug Reporting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Bug-Reporting) | Information needed for useful bug reports |
 
 ## Current platform target
 
@@ -90,6 +90,6 @@ Pages inherited from the historical Slimefun 4 wiki are reference material. If a
 
 ## Credits and licensing
 
-Slimefun Legacy exists because of years of work by the original Slimefun developers, addon authors, translators, testers, wiki contributors and server communities. Classic wiki material is reused from [Slimefun/Wiki](https://github.com/Slimefun/Wiki) under its MIT license. See [Upstream Wiki Attribution](Upstream-Wiki-Attribution.md) and [Credits, Licensing & Support](Credits-Licensing-and-Support.md).
+Slimefun Legacy exists because of years of work by the original Slimefun developers, addon authors, translators, testers, wiki contributors and server communities. Classic wiki material is reused from [Slimefun/Wiki](https://github.com/Slimefun/Wiki) under its MIT license. See [Upstream Wiki Attribution](https://github.com/wickidcow/Slimefun-Legacy/wiki/Upstream-Wiki-Attribution) and [Credits, Licensing & Support](https://github.com/wickidcow/Slimefun-Legacy/wiki/Credits-Licensing-and-Support).
 
 > **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**

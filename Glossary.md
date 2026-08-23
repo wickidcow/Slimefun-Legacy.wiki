@@ -66,4 +66,4 @@ Tool that records where server time is being spent. Slimefun's `/sf timings` pro
 
 ## Need a term added?
 
-See **[Contributing to the Wiki](Contributing-to-the-Wiki.md)** or open a documentation issue with the term and where you encountered it.
+See **[Contributing to the Wiki](https://github.com/wickidcow/Slimefun-Legacy/wiki/Contributing-to-the-Wiki)** or open a documentation issue with the term and where you encountered it.

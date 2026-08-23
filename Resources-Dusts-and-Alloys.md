@@ -64,15 +64,15 @@ Later, Cargo can automate much of this movement.
 
 ## GEO resources
 
-Some advanced resources are associated with Slimefun's GEO systems rather than normal mining. GEO scanning and mining are covered in **[GPS, GEO & Teleportation](GPS-GEO-and-Teleportation.md)**.
+Some advanced resources are associated with Slimefun's GEO systems rather than normal mining. GEO scanning and mining are covered in **[GPS, GEO & Teleportation](https://github.com/wickidcow/Slimefun-Legacy/wiki/GPS-GEO-and-Teleportation)**.
 
 ## Radioactive materials
 
-Some late-game resources should not be handled like ordinary crafting ingredients. See **[Radiation & Reactors](Radiation-and-Reactors.md)** before carrying nuclear materials around your base.
+Some late-game resources should not be handled like ordinary crafting ingredients. See **[Radiation & Reactors](https://github.com/wickidcow/Slimefun-Legacy/wiki/Radiation-and-Reactors)** before carrying nuclear materials around your base.
 
 ## Related pages
 
-- **[Research & Progression](Research-and-Progression.md)**
-- **[Multiblocks & Basic Machines](Multiblocks-and-Basic-Machines.md)**
-- **[Enhanced Guide](Enhanced-Guide.md)**
-- **[Cargo Networks](Cargo-Networks.md)**
+- **[Research & Progression](https://github.com/wickidcow/Slimefun-Legacy/wiki/Research-and-Progression)**
+- **[Multiblocks & Basic Machines](https://github.com/wickidcow/Slimefun-Legacy/wiki/Multiblocks-and-Basic-Machines)**
+- **[Enhanced Guide](https://github.com/wickidcow/Slimefun-Legacy/wiki/Enhanced-Guide)**
+- **[Cargo Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Cargo-Networks)**

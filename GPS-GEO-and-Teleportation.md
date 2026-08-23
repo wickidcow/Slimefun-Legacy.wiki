@@ -73,11 +73,11 @@ Do not assume operator testing represents normal player behavior.
 
 ## GEO resources and addons
 
-Addons can introduce their own resource types, scanners or extraction systems. When a GEO-related addon does not behave as expected, check **[Compatibility & Addons](Compatibility-and-Addons.md)** and the addon's own documentation.
+Addons can introduce their own resource types, scanners or extraction systems. When a GEO-related addon does not behave as expected, check **[Compatibility & Addons](https://github.com/wickidcow/Slimefun-Legacy/wiki/Compatibility-and-Addons)** and the addon's own documentation.
 
 ## Related pages
 
-- **[Resources, Dusts & Alloys](Resources-Dusts-and-Alloys.md)**
-- **[Energy Networks](Energy-Networks.md)**
-- **[Server Owner Guide](Server-Owner-Guide.md)**
-- **[Troubleshooting](Troubleshooting.md)**
+- **[Resources, Dusts & Alloys](https://github.com/wickidcow/Slimefun-Legacy/wiki/Resources-Dusts-and-Alloys)**
+- **[Energy Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Energy-Networks)**
+- **[Server Owner Guide](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Owner-Guide)**
+- **[Troubleshooting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Troubleshooting)**

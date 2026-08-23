@@ -95,7 +95,7 @@ Only after reviewing the results should an operator consider:
 /sf doctor repair confirm
 ```
 
-See [Doctor & Diagnostics](Doctor-and-Diagnostics.md).
+See [Doctor & Diagnostics](https://github.com/wickidcow/Slimefun-Legacy/wiki/Doctor-and-Diagnostics).
 
 ## Rollback rule
 

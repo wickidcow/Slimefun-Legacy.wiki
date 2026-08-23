@@ -52,4 +52,4 @@ Check these in order:
 7. Is the recipe contributed by an addon that failed to enable?
 8. Run `/sf versions` and ask an admin to check `/sf doctor compatibility` if an addon is involved.
 
-See [Troubleshooting](Troubleshooting.md) for the full diagnostic flow.
+See [Troubleshooting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Troubleshooting) for the full diagnostic flow.

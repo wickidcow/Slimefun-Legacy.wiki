@@ -108,7 +108,7 @@ Useful evidence includes:
 - addon ownership of expensive machines
 - whether performance returns to normal when a specific machine/network is removed on staging
 
-See **[Server Performance](Server-Performance.md)**.
+See **[Server Performance](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Performance)**.
 
 ## Test on staging when possible
 
@@ -137,7 +137,7 @@ That is enough for a maintainer to reproduce the problem instead of guessing.
 
 ## Related pages
 
-- **[Troubleshooting](Troubleshooting.md)**
-- **[Doctor & Diagnostics](Doctor-and-Diagnostics.md)**
-- **[Compatibility & Addons](Compatibility-and-Addons.md)**
-- **[Server Performance](Server-Performance.md)**
+- **[Troubleshooting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Troubleshooting)**
+- **[Doctor & Diagnostics](https://github.com/wickidcow/Slimefun-Legacy/wiki/Doctor-and-Diagnostics)**
+- **[Compatibility & Addons](https://github.com/wickidcow/Slimefun-Legacy/wiki/Compatibility-and-Addons)**
+- **[Server Performance](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Performance)**

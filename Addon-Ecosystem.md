@@ -120,11 +120,11 @@ Collect:
 - `/sf doctor dependencies <plugin>`
 - reproduction steps
 
-Then follow **[Bug Reporting](Bug-Reporting.md)**.
+Then follow **[Bug Reporting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Bug-Reporting)**.
 
 ## Related pages
 
-- **[Compatibility & Addons](Compatibility-and-Addons.md)**
-- **[Developer Guide](Developer-Guide.md)**
-- **[Doctor & Diagnostics](Doctor-and-Diagnostics.md)**
-- **[Bug Reporting](Bug-Reporting.md)**
+- **[Compatibility & Addons](https://github.com/wickidcow/Slimefun-Legacy/wiki/Compatibility-and-Addons)**
+- **[Developer Guide](https://github.com/wickidcow/Slimefun-Legacy/wiki/Developer-Guide)**
+- **[Doctor & Diagnostics](https://github.com/wickidcow/Slimefun-Legacy/wiki/Doctor-and-Diagnostics)**
+- **[Bug Reporting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Bug-Reporting)**

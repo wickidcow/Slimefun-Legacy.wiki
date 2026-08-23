@@ -4,6 +4,6 @@ Modern Slimefun performance work should be evidence-driven. Avoid blindly loweri
 
 Start with the maintained Legacy guide:
 
-➡️ **[Server Performance](Server-Performance.md)**
+➡️ **[Server Performance](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Performance)**
 
 Pay particular attention to dense machine areas, Cargo networks, addon tickers, chunk loading, entity-heavy builds and cross-plugin automation. Slimefun Legacy includes runtime isolation and diagnostic tooling that can help distinguish a failing machine callback from general server load.

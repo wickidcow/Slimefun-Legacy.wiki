@@ -61,7 +61,7 @@ URID:
 
 Increasing ticker delay can reduce how often machine work is processed, but it also slows visible machine behavior. Do not change this as a first response to lag; profile first.
 
-See **[Server Performance](Server-Performance.md)**.
+See **[Server Performance](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Performance)**.
 
 ## Cargo and energy network settings
 
@@ -141,7 +141,7 @@ Slimefun Legacy adds a `stability:` section for production-server safeguards, in
 
 Examples include thresholds and cooldowns for repeatedly failing machine callbacks. These systems are designed to isolate pathological failures rather than change normal healthy machine behavior.
 
-Use **[Doctor & Diagnostics](Doctor-and-Diagnostics.md)** before changing safety thresholds just to hide an error.
+Use **[Doctor & Diagnostics](https://github.com/wickidcow/Slimefun-Legacy/wiki/Doctor-and-Diagnostics)** before changing safety thresholds just to hide an error.
 
 ## Storage & Item Doctor configuration
 
@@ -163,7 +163,7 @@ For production servers:
 
 ## Related pages
 
-- **[Installation & Upgrades](Installation-and-Upgrades.md)**
-- **[Server Owner Guide](Server-Owner-Guide.md)**
-- **[Server Performance](Server-Performance.md)**
-- **[Doctor & Diagnostics](Doctor-and-Diagnostics.md)**
+- **[Installation & Upgrades](https://github.com/wickidcow/Slimefun-Legacy/wiki/Installation-and-Upgrades)**
+- **[Server Owner Guide](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Owner-Guide)**
+- **[Server Performance](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Performance)**
+- **[Doctor & Diagnostics](https://github.com/wickidcow/Slimefun-Legacy/wiki/Doctor-and-Diagnostics)**

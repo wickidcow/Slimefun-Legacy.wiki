@@ -49,7 +49,7 @@ The safest rule is to treat armor as an active gameplay system, not merely custo
 
 ## Hazmat equipment
 
-Nuclear materials are covered separately in **[Radiation & Reactors](Radiation-and-Reactors.md)**.
+Nuclear materials are covered separately in **[Radiation & Reactors](https://github.com/wickidcow/Slimefun-Legacy/wiki/Radiation-and-Reactors)**.
 
 For normal Slimefun radiation protection, wear the complete intended protective set. Mixing pieces from different armor sets should not be assumed to provide the same result.
 
@@ -97,7 +97,7 @@ If a tool or armor item suddenly loses its special behavior:
 
 ## Related pages
 
-- **[Magic, Runes & Talismans](Magic-Runes-and-Talismans.md)**
-- **[Radiation & Reactors](Radiation-and-Reactors.md)**
-- **[Protection Plugins & Claims](Protection-Plugins-and-Claims.md)**
-- **[Troubleshooting](Troubleshooting.md)**
+- **[Magic, Runes & Talismans](https://github.com/wickidcow/Slimefun-Legacy/wiki/Magic-Runes-and-Talismans)**
+- **[Radiation & Reactors](https://github.com/wickidcow/Slimefun-Legacy/wiki/Radiation-and-Reactors)**
+- **[Protection Plugins & Claims](https://github.com/wickidcow/Slimefun-Legacy/wiki/Protection-Plugins-and-Claims)**
+- **[Troubleshooting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Troubleshooting)**

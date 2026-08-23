@@ -72,17 +72,17 @@ Check:
 - unloaded chunks
 - addon ownership if it is not a core Android
 
-If a runtime exception appears, follow **[Bug Reporting](Bug-Reporting.md)**.
+If a runtime exception appears, follow **[Bug Reporting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Bug-Reporting)**.
 
 ## Server-owner note
 
 Large numbers of continuously running Androids can contribute to server work just like machines and networks. If an area becomes expensive, profile it rather than assuming Cargo or energy is responsible.
 
-See **[Server Performance](Server-Performance.md)**.
+See **[Server Performance](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Performance)**.
 
 ## Related pages
 
-- **[Slimefun Legacy in a Nutshell](Slimefun-in-a-Nutshell.md)**
-- **[Research & Progression](Research-and-Progression.md)**
-- **[Server Performance](Server-Performance.md)**
-- **[Troubleshooting](Troubleshooting.md)**
+- **[Slimefun Legacy in a Nutshell](https://github.com/wickidcow/Slimefun-Legacy/wiki/Slimefun-in-a-Nutshell)**
+- **[Research & Progression](https://github.com/wickidcow/Slimefun-Legacy/wiki/Research-and-Progression)**
+- **[Server Performance](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Performance)**
+- **[Troubleshooting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Troubleshooting)**

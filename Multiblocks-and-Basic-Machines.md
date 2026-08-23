@@ -47,7 +47,7 @@ A major progression milestone is replacing manual processing with electric equiv
 
 For example, a player may begin with manual crushing, washing and smelting before moving into powered machines that perform the same production steps automatically or more efficiently.
 
-That progression naturally leads into **[Energy Networks](Energy-Networks.md)** and **[Cargo Networks](Cargo-Networks.md)**.
+That progression naturally leads into **[Energy Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Energy-Networks)** and **[Cargo Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Cargo-Networks)**.
 
 ## Multiblocks and protection plugins
 
@@ -66,7 +66,7 @@ Even in an advanced factory, keep a small manual-workshop area containing the im
 
 ## Related pages
 
-- **[Getting Started](Getting-Started.md)**
-- **[Resources, Dusts & Alloys](Resources-Dusts-and-Alloys.md)**
-- **[Energy Networks](Energy-Networks.md)**
-- **[Cargo Networks](Cargo-Networks.md)**
+- **[Getting Started](https://github.com/wickidcow/Slimefun-Legacy/wiki/Getting-Started)**
+- **[Resources, Dusts & Alloys](https://github.com/wickidcow/Slimefun-Legacy/wiki/Resources-Dusts-and-Alloys)**
+- **[Energy Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Energy-Networks)**
+- **[Cargo Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Cargo-Networks)**

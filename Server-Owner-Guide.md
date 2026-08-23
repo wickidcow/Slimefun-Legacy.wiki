@@ -8,7 +8,7 @@ Running Slimefun is closer to operating a modpack than installing a small utilit
 
 Before a production upgrade, clone representative data and test the exact Paper, Java, Slimefun Legacy and addon versions you intend to deploy.
 
-See **[Installation & Upgrades](Installation-and-Upgrades.md)** for the deployment sequence.
+See **[Installation & Upgrades](https://github.com/wickidcow/Slimefun-Legacy/wiki/Installation-and-Upgrades)** for the deployment sequence.
 
 ### 2. Keep a known-good plugin set
 
@@ -18,7 +18,7 @@ Archive the exact JARs from the last stable deployment. A backup is much more us
 
 Keep a copy of the configuration that produced each known-good deployment. When changing machine/network timing, research, radiation or stability settings, change one group at a time and document why.
 
-See **[Server Configuration](Server-Configuration.md)**.
+See **[Server Configuration](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Configuration)**.
 
 ### 4. Treat addon changes as platform changes
 
@@ -32,7 +32,7 @@ Use:
 /sf doctor dependencies
 ```
 
-Read **[Addon Ecosystem](Addon-Ecosystem.md)** before deploying a large addon stack.
+Read **[Addon Ecosystem](https://github.com/wickidcow/Slimefun-Legacy/wiki/Addon-Ecosystem)** before deploying a large addon stack.
 
 ### 5. Watch machine and storage health
 
@@ -64,7 +64,7 @@ Use full restarts. Reloading a complex plugin ecosystem can leave tasks, invento
 
 Do not assume Slimefun integration is correct because a machine works as an operator. Test normal players, claim boundaries, protected containers, Androids, special tools and entity interactions.
 
-See **[Protection Plugins & Claims](Protection-Plugins-and-Claims.md)**.
+See **[Protection Plugins & Claims](https://github.com/wickidcow/Slimefun-Legacy/wiki/Protection-Plugins-and-Claims)**.
 
 ## Performance practices
 
@@ -81,7 +81,7 @@ Useful evidence includes:
 - repeated stack traces;
 - region/thread ownership on Folia.
 
-The full workflow is in **[Server Performance](Server-Performance.md)**.
+The full workflow is in **[Server Performance](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Performance)**.
 
 ## Factory policy
 
@@ -96,7 +96,7 @@ Large public servers benefit from clear automation rules. Consider documenting e
 
 The goal is not to ban automation; it is to prevent one uncontrolled build from becoming everyone else's performance problem.
 
-See **[Factory Design Patterns](Factory-Design-Patterns.md)** for designs that are easier to operate and troubleshoot.
+See **[Factory Design Patterns](https://github.com/wickidcow/Slimefun-Legacy/wiki/Factory-Design-Patterns)** for designs that are easier to operate and troubleshoot.
 
 ## Folia
 
@@ -106,10 +106,10 @@ If you want the least surprising production environment, use the primary Paper t
 
 ## Security and permissions
 
-Keep cheat, debug, migration, repair, backpack-other and bypass permissions restricted to trusted operators. Review **[Commands & Permissions](Commands-and-Permissions.md)** before delegating administrative access.
+Keep cheat, debug, migration, repair, backpack-other and bypass permissions restricted to trusted operators. Review **[Commands & Permissions](https://github.com/wickidcow/Slimefun-Legacy/wiki/Commands-and-Permissions)** before delegating administrative access.
 
 When reporting a security-sensitive issue, remove tokens, passwords and private server information from logs before sharing them.
 
 ## Administrator quick links
 
-**[Configuration](Server-Configuration.md)** · **[Performance](Server-Performance.md)** · **[Protection](Protection-Plugins-and-Claims.md)** · **[Addons](Addon-Ecosystem.md)** · **[Doctor](Doctor-and-Diagnostics.md)** · **[Troubleshooting](Troubleshooting.md)** · **[Bug Reporting](Bug-Reporting.md)**
+**[Configuration](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Configuration)** · **[Performance](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Performance)** · **[Protection](https://github.com/wickidcow/Slimefun-Legacy/wiki/Protection-Plugins-and-Claims)** · **[Addons](https://github.com/wickidcow/Slimefun-Legacy/wiki/Addon-Ecosystem)** · **[Doctor](https://github.com/wickidcow/Slimefun-Legacy/wiki/Doctor-and-Diagnostics)** · **[Troubleshooting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Troubleshooting)** · **[Bug Reporting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Bug-Reporting)**

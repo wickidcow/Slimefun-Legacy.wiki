@@ -80,6 +80,6 @@ Never use `/reload` as an upgrade or repair method.
 
 ## Related pages
 
-- **[Doctor & Diagnostics](Doctor-and-Diagnostics.md)**
-- **[Installation & Upgrades](Installation-and-Upgrades.md)**
-- **[Troubleshooting](Troubleshooting.md)**
+- **[Doctor & Diagnostics](https://github.com/wickidcow/Slimefun-Legacy/wiki/Doctor-and-Diagnostics)**
+- **[Installation & Upgrades](https://github.com/wickidcow/Slimefun-Legacy/wiki/Installation-and-Upgrades)**
+- **[Troubleshooting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Troubleshooting)**

@@ -66,7 +66,7 @@ When a rune, talisman or magical gadget does not work:
 
 ## Related pages
 
-- **[Enhanced Guide](Enhanced-Guide.md)**
-- **[Research & Progression](Research-and-Progression.md)**
-- **[Tools, Armor & Equipment](Tools-Armor-and-Equipment.md)**
-- **[Doctor & Diagnostics](Doctor-and-Diagnostics.md)**
+- **[Enhanced Guide](https://github.com/wickidcow/Slimefun-Legacy/wiki/Enhanced-Guide)**
+- **[Research & Progression](https://github.com/wickidcow/Slimefun-Legacy/wiki/Research-and-Progression)**
+- **[Tools, Armor & Equipment](https://github.com/wickidcow/Slimefun-Legacy/wiki/Tools-Armor-and-Equipment)**
+- **[Doctor & Diagnostics](https://github.com/wickidcow/Slimefun-Legacy/wiki/Doctor-and-Diagnostics)**

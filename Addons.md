@@ -16,7 +16,7 @@ Use `/sf versions`, `/sf doctor compatibility`, and `/sf doctor dependencies` to
 
 ## Legacy-maintained and tested addons
 
-See [Addon Ecosystem](Addon-Ecosystem.md) for the current Legacy-oriented addon guidance and [Compatibility & Addons](Compatibility-and-Addons.md) for compatibility expectations.
+See [Addon Ecosystem](https://github.com/wickidcow/Slimefun-Legacy/wiki/Addon-Ecosystem) for the current Legacy-oriented addon guidance and [Compatibility & Addons](https://github.com/wickidcow/Slimefun-Legacy/wiki/Compatibility-and-Addons) for compatibility expectations.
 
 ## Existing worlds
 
@@ -24,4 +24,4 @@ When replacing an addon build, back up first and verify item IDs, block data and
 
 ## Addon developers
 
-See the [Developer Guide](Developer-Guide.md) for API and compatibility guidance.
+See the [Developer Guide](https://github.com/wickidcow/Slimefun-Legacy/wiki/Developer-Guide) for API and compatibility guidance.

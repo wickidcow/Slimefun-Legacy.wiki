@@ -42,7 +42,7 @@ Legacy's normal English-first experience does not require it. If you deliberatel
 
 ## What should I do before reporting a bug?
 
-Run `/sf versions`, Doctor status/compatibility/dependency checks, save the full exception and reproduce on staging if possible. See [Troubleshooting](Troubleshooting.md).
+Run `/sf versions`, Doctor status/compatibility/dependency checks, save the full exception and reproduce on staging if possible. See [Troubleshooting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Troubleshooting).
 
 ## Can I disable items?
 

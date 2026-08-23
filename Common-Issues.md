@@ -1,6 +1,6 @@
 # Common Issues
 
-This page is the quick entry point for Slimefun Legacy problems. For a full diagnostic flow, use [Troubleshooting](Troubleshooting.md).
+This page is the quick entry point for Slimefun Legacy problems. For a full diagnostic flow, use [Troubleshooting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Troubleshooting).
 
 ## An item or machine does not work
 
@@ -16,16 +16,16 @@ Use `/sf versions`, `/sf doctor dependencies`, and `/sf doctor compatibility <pl
 
 ## Items have old or translated names
 
-Use the Storage and Item Doctor workflow described in [Doctor & Diagnostics](Doctor-and-Diagnostics.md). Always run a scan before confirming a repair.
+Use the Storage and Item Doctor workflow described in [Doctor & Diagnostics](https://github.com/wickidcow/Slimefun-Legacy/wiki/Doctor-and-Diagnostics). Always run a scan before confirming a repair.
 
 ## Cargo behaves unexpectedly
 
-See [Cargo Networks](Cargo-Networks.md). Confirm channel configuration and connected inventories before assuming the network is broken.
+See [Cargo Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Cargo-Networks). Confirm channel configuration and connected inventories before assuming the network is broken.
 
 ## The server has performance problems
 
-See [Server Performance](Server-Performance.md). Capture timings or profiling evidence and identify the exact machine/addon behavior before changing random settings.
+See [Server Performance](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Performance). Capture timings or profiling evidence and identify the exact machine/addon behavior before changing random settings.
 
 ## Still stuck?
 
-Read [Bug Reporting](Bug-Reporting.md) before opening an issue. Include the full startup log, server version, Java version, exact Slimefun Legacy build, addon versions, complete exception and reproduction steps.
+Read [Bug Reporting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Bug-Reporting) before opening an issue. Include the full startup log, server version, Java version, exact Slimefun Legacy build, addon versions, complete exception and reproduction steps.

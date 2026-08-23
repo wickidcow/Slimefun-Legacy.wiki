@@ -94,7 +94,7 @@ Reactors and radioactive storage deserve their own area.
 
 Keep nuclear fuel, coolant, byproducts and reactor Cargo separate from beginner storage and general-purpose factory channels.
 
-See **[Radiation & Reactors](Radiation-and-Reactors.md)**.
+See **[Radiation & Reactors](https://github.com/wickidcow/Slimefun-Legacy/wiki/Radiation-and-Reactors)**.
 
 ## Pattern 8: Label everything
 
@@ -165,7 +165,7 @@ This is much faster than randomly replacing blocks.
 
 ## Related pages
 
-- **[Electric Machines](Electric-Machines.md)**
-- **[Energy Networks](Energy-Networks.md)**
-- **[Cargo Networks](Cargo-Networks.md)**
-- **[Server Performance](Server-Performance.md)**
+- **[Electric Machines](https://github.com/wickidcow/Slimefun-Legacy/wiki/Electric-Machines)**
+- **[Energy Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Energy-Networks)**
+- **[Cargo Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Cargo-Networks)**
+- **[Server Performance](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Performance)**

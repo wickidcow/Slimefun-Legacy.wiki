@@ -63,8 +63,8 @@ If a recipe unexpectedly appears locked or unlocked:
 3. Confirm the player has the expected research.
 4. Check whether an addon owns the item.
 5. Restart normally if configuration was changed — do not use `/reload`.
-6. For persistent problems, gather diagnostics from **[Doctor & Diagnostics](Doctor-and-Diagnostics.md)**.
+6. For persistent problems, gather diagnostics from **[Doctor & Diagnostics](https://github.com/wickidcow/Slimefun-Legacy/wiki/Doctor-and-Diagnostics)**.
 
 ## Next steps
 
-Once you understand research, continue with **[Multiblocks & Basic Machines](Multiblocks-and-Basic-Machines.md)** and **[Resources, Dusts & Alloys](Resources-Dusts-and-Alloys.md)**.
+Once you understand research, continue with **[Multiblocks & Basic Machines](https://github.com/wickidcow/Slimefun-Legacy/wiki/Multiblocks-and-Basic-Machines)** and **[Resources, Dusts & Alloys](https://github.com/wickidcow/Slimefun-Legacy/wiki/Resources-Dusts-and-Alloys)**.

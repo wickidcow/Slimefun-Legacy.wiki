@@ -38,7 +38,7 @@ Prefer:
 - fewer unnecessary connector nodes
 - reasonable network limits
 
-See **[Cargo Networks](Cargo-Networks.md)** and **[Energy Networks](Energy-Networks.md)**.
+See **[Cargo Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Cargo-Networks)** and **[Energy Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Energy-Networks)**.
 
 ## 4. Watch addon behavior
 
@@ -125,8 +125,8 @@ When TPS or MSPT suddenly worsens:
 
 ## Related pages
 
-- **[Server Owner Guide](Server-Owner-Guide.md)**
-- **[Doctor & Diagnostics](Doctor-and-Diagnostics.md)**
-- **[Cargo Networks](Cargo-Networks.md)**
-- **[Energy Networks](Energy-Networks.md)**
-- **[Troubleshooting](Troubleshooting.md)**
+- **[Server Owner Guide](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Owner-Guide)**
+- **[Doctor & Diagnostics](https://github.com/wickidcow/Slimefun-Legacy/wiki/Doctor-and-Diagnostics)**
+- **[Cargo Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Cargo-Networks)**
+- **[Energy Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Energy-Networks)**
+- **[Troubleshooting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Troubleshooting)**

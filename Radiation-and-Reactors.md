@@ -80,7 +80,7 @@ If radiation or reactor behavior changes unexpectedly after an update:
 
 ## Related pages
 
-- **[Energy Networks](Energy-Networks.md)**
-- **[Cargo Networks](Cargo-Networks.md)**
-- **[Resources, Dusts & Alloys](Resources-Dusts-and-Alloys.md)**
-- **[Troubleshooting](Troubleshooting.md)**
+- **[Energy Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Energy-Networks)**
+- **[Cargo Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Cargo-Networks)**
+- **[Resources, Dusts & Alloys](https://github.com/wickidcow/Slimefun-Legacy/wiki/Resources-Dusts-and-Alloys)**
+- **[Troubleshooting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Troubleshooting)**

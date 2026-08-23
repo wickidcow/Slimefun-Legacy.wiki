@@ -4,7 +4,7 @@ The Legacy wiki is maintained from Markdown files under `docs/wiki` in the Slime
 
 To improve or correct a page, see:
 
-➡️ **[Contributing to the Wiki](Contributing-to-the-Wiki.md)**
+➡️ **[Contributing to the Wiki](https://github.com/wickidcow/Slimefun-Legacy/wiki/Contributing-to-the-Wiki)**
 
 ## What to improve
 

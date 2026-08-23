@@ -30,8 +30,8 @@ Slimefun Legacy is a server plugin. Players do **not** need to install a client 
 
 Back up worlds, player data, Slimefun data, databases and addon data first. Remove or archive the previous core JAR so the server cannot load two competing Slimefun implementations.
 
-For a fuller production migration checklist, see [Installation & Upgrades](Installation-and-Upgrades.md).
+For a fuller production migration checklist, see [Installation & Upgrades](https://github.com/wickidcow/Slimefun-Legacy/wiki/Installation-and-Upgrades).
 
 ## Addons
 
-Install Slimefun addons only after the core starts cleanly. See [Addons](Addons.md) and [Compatibility & Addons](Compatibility-and-Addons.md) before moving a large historical addon stack to a new server version.
+Install Slimefun addons only after the core starts cleanly. See [Addons](https://github.com/wickidcow/Slimefun-Legacy/wiki/Addons) and [Compatibility & Addons](https://github.com/wickidcow/Slimefun-Legacy/wiki/Compatibility-and-Addons) before moving a large historical addon stack to a new server version.

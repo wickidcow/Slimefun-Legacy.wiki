@@ -4,6 +4,6 @@ Slimefun Legacy keeps the established Slimefun permission model wherever practic
 
 The maintained Legacy permission reference is combined with the command reference here:
 
-➡️ **[Commands & Permissions](Commands-and-Permissions.md)**
+➡️ **[Commands & Permissions](https://github.com/wickidcow/Slimefun-Legacy/wiki/Commands-and-Permissions)**
 
 When using a permissions plugin such as LuckPerms, verify the effective permission in the player's actual world and context rather than assuming a group assignment is active everywhere.

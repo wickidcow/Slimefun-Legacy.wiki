@@ -69,7 +69,7 @@ For production servers:
 - profile heavy factories with `/sf timings` and a server profiler such as spark
 - use the network limits and Cargo timing settings appropriate for your server
 
-See **[Server Performance](Server-Performance.md)** for administrator guidance.
+See **[Server Performance](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Performance)** for administrator guidance.
 
 ## Legacy safety behavior
 
@@ -93,7 +93,7 @@ When Cargo stops moving items:
 
 ## Related pages
 
-- **[Energy Networks](Energy-Networks.md)**
-- **[Energy, Cargo & Automation](Energy-Cargo-and-Automation.md)**
-- **[Server Performance](Server-Performance.md)**
-- **[Troubleshooting](Troubleshooting.md)**
+- **[Energy Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Energy-Networks)**
+- **[Energy, Cargo & Automation](https://github.com/wickidcow/Slimefun-Legacy/wiki/Energy-Cargo-and-Automation)**
+- **[Server Performance](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Performance)**
+- **[Troubleshooting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Troubleshooting)**

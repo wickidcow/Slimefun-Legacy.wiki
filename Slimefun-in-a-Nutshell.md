@@ -63,11 +63,11 @@ Slimefun Legacy focuses on:
 
 ## Where should I go next?
 
-- New player: **[Getting Started](Getting-Started.md)**
-- Learn progression: **[Research & Progression](Research-and-Progression.md)**
-- Learn machines: **[Multiblocks & Basic Machines](Multiblocks-and-Basic-Machines.md)**
-- Build automation: **[Cargo Networks](Cargo-Networks.md)**
-- Build power: **[Energy Networks](Energy-Networks.md)**
-- Server owner: **[Server Owner Guide](Server-Owner-Guide.md)**
+- New player: **[Getting Started](https://github.com/wickidcow/Slimefun-Legacy/wiki/Getting-Started)**
+- Learn progression: **[Research & Progression](https://github.com/wickidcow/Slimefun-Legacy/wiki/Research-and-Progression)**
+- Learn machines: **[Multiblocks & Basic Machines](https://github.com/wickidcow/Slimefun-Legacy/wiki/Multiblocks-and-Basic-Machines)**
+- Build automation: **[Cargo Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Cargo-Networks)**
+- Build power: **[Energy Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Energy-Networks)**
+- Server owner: **[Server Owner Guide](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Owner-Guide)**
 
 > Slimefun Legacy is an unofficial, independently maintained downstream fork of Slimefun 4 and is not affiliated with Mojang Studios or Microsoft.

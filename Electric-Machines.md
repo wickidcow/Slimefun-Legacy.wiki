@@ -12,7 +12,7 @@ Make sure you understand three systems first:
 
 If any one of those is missing, a machine can look completely built while doing nothing.
 
-See **[Energy Networks](Energy-Networks.md)** before creating a large electric workshop.
+See **[Energy Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Energy-Networks)** before creating a large electric workshop.
 
 ## Common electric-machine families
 
@@ -78,7 +78,7 @@ A reliable factory pattern is:
 
 Prove each step before chaining many machines together. This makes it much easier to identify whether a failure is in the recipe, energy network or Cargo routing.
 
-See **[Cargo Networks](Cargo-Networks.md)**.
+See **[Cargo Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Cargo-Networks)**.
 
 ## Addon machines
 
@@ -86,11 +86,11 @@ Addon electric machines may use the classic Slimefun machine APIs or their own c
 
 Slimefun Legacy exposes machine recipe-provider and input-fill adapter APIs to make Enhanced Guide and safe automation integration easier for compatible addons.
 
-For an addon machine that behaves differently from core machines, check **[Addon Ecosystem](Addon-Ecosystem.md)** before treating it as a core bug.
+For an addon machine that behaves differently from core machines, check **[Addon Ecosystem](https://github.com/wickidcow/Slimefun-Legacy/wiki/Addon-Ecosystem)** before treating it as a core bug.
 
 ## Related pages
 
-- **[Energy Networks](Energy-Networks.md)**
-- **[Cargo Networks](Cargo-Networks.md)**
-- **[Resources, Dusts & Alloys](Resources-Dusts-and-Alloys.md)**
-- **[Server Performance](Server-Performance.md)**
+- **[Energy Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Energy-Networks)**
+- **[Cargo Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Cargo-Networks)**
+- **[Resources, Dusts & Alloys](https://github.com/wickidcow/Slimefun-Legacy/wiki/Resources-Dusts-and-Alloys)**
+- **[Server Performance](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Performance)**

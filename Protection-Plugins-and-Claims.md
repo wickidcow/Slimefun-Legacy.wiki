@@ -86,12 +86,12 @@ Collect:
 - whether the owner was online
 - any console exception
 
-Then report it using **[Bug Reporting](Bug-Reporting.md)**.
+Then report it using **[Bug Reporting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Bug-Reporting)**.
 
 ## Related pages
 
-- **[Programmable Androids](Programmable-Androids.md)**
-- **[Tools, Armor & Equipment](Tools-Armor-and-Equipment.md)**
-- **[Cargo Networks](Cargo-Networks.md)**
-- **[GPS, GEO & Teleportation](GPS-GEO-and-Teleportation.md)**
-- **[Bug Reporting](Bug-Reporting.md)**
+- **[Programmable Androids](https://github.com/wickidcow/Slimefun-Legacy/wiki/Programmable-Androids)**
+- **[Tools, Armor & Equipment](https://github.com/wickidcow/Slimefun-Legacy/wiki/Tools-Armor-and-Equipment)**
+- **[Cargo Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Cargo-Networks)**
+- **[GPS, GEO & Teleportation](https://github.com/wickidcow/Slimefun-Legacy/wiki/GPS-GEO-and-Teleportation)**
+- **[Bug Reporting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Bug-Reporting)**

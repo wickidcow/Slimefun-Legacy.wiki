@@ -57,7 +57,7 @@ For addon machines, run `/sf versions` and `/sf doctor compatibility <plugin>` w
 
 Nuclear and other reactor systems can have additional fuel, cooling, byproduct or safety requirements. Treat them as a separate progression step rather than dropping them into a starter network without planning.
 
-See **[Radiation & Reactors](Radiation-and-Reactors.md)**.
+See **[Radiation & Reactors](https://github.com/wickidcow/Slimefun-Legacy/wiki/Radiation-and-Reactors)**.
 
 ## Folia note
 
@@ -75,11 +75,11 @@ For busy servers:
 - profile rather than guessing
 - investigate addon machines individually when one network becomes expensive
 
-See **[Server Performance](Server-Performance.md)**.
+See **[Server Performance](https://github.com/wickidcow/Slimefun-Legacy/wiki/Server-Performance)**.
 
 ## Related pages
 
-- **[Cargo Networks](Cargo-Networks.md)**
-- **[Energy, Cargo & Automation](Energy-Cargo-and-Automation.md)**
-- **[Radiation & Reactors](Radiation-and-Reactors.md)**
-- **[Troubleshooting](Troubleshooting.md)**
+- **[Cargo Networks](https://github.com/wickidcow/Slimefun-Legacy/wiki/Cargo-Networks)**
+- **[Energy, Cargo & Automation](https://github.com/wickidcow/Slimefun-Legacy/wiki/Energy-Cargo-and-Automation)**
+- **[Radiation & Reactors](https://github.com/wickidcow/Slimefun-Legacy/wiki/Radiation-and-Reactors)**
+- **[Troubleshooting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Troubleshooting)**
