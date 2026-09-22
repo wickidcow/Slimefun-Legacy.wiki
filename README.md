@@ -26,6 +26,7 @@ Start at **[Home](https://github.com/wickidcow/Slimefun-Legacy/wiki/Home)**.
 - [Commands & Permissions](https://github.com/wickidcow/Slimefun-Legacy/wiki/Commands-and-Permissions)
 - [Compatibility & Addons](https://github.com/wickidcow/Slimefun-Legacy/wiki/Compatibility-and-Addons)
 - [Doctor & Diagnostics](https://github.com/wickidcow/Slimefun-Legacy/wiki/Doctor-and-Diagnostics)
+- [Slimefun Doctor Commands](https://github.com/wickidcow/Slimefun-Legacy/wiki/Slimefun-Doctor-Commands)
 - [Troubleshooting](https://github.com/wickidcow/Slimefun-Legacy/wiki/Troubleshooting)
 
 ### Developers and project information

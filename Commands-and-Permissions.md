@@ -43,7 +43,7 @@ Slimefun accepts both `/slimefun` and `/sf`. This page focuses on the commands m
 /sf doctor repair confirm
 ```
 
-See [Doctor & Diagnostics](https://github.com/wickidcow/Slimefun-Legacy/wiki/Doctor-and-Diagnostics) before running repair operations.
+See [Doctor & Diagnostics](https://github.com/wickidcow/Slimefun-Legacy/wiki/Doctor-and-Diagnostics) for workflows and the [Slimefun Doctor Command Reference](https://github.com/wickidcow/Slimefun-Legacy/wiki/Slimefun-Doctor-Commands) for the complete admin command catalog.
 
 ## Important bypass permissions
 
